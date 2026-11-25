@@ -73,6 +73,7 @@ h2 { font-size: clamp(28px, 3vw, 40px); line-height: 1.45; letter-spacing: -1.5p
 .service-grid p, .process p { color: var(--muted); font-size: 14px; }
 .service-detail { display: block; margin-top: 20px; color: var(--primary); font-size: 11px; line-height: 1.7; }
 .product { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: #f0edf7; border-radius: 12px; overflow: hidden; }
+.product + .product { margin-top: 24px; }
 .product-copy { padding: 40px; }
 .tag { display: inline-block; border: 1px solid #bdb3d4; border-radius: 30px; padding: 5px 11px; font-size: 11px; line-height: 1.6; }
 .product h3 { margin-top: 20px; font-size: 34px; letter-spacing: -1px; font-weight: 600; }
