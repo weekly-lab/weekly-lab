@@ -31,7 +31,7 @@ nav { display: flex; align-items: center; gap: 24px; font-size: 14px; font-weigh
 nav a:hover, .hero-bottom a:hover, .closing a:hover, .text-link:hover { text-decoration: underline; text-underline-offset: 6px; }
 .nav-pill { background: var(--primary); color: #fff; border: 1px solid var(--primary); border-radius: 30px; padding: 12px 18px; }
 .nav-pill span { margin-left: 12px; }
-.hero { display: grid; grid-template-columns: 1.3fr 1fr; column-gap: 36px; padding-top: 76px; }
+.hero { display: grid; grid-template-columns: 1.3fr 1fr; column-gap: 36px; padding-top: 32px; }
 .hero-copy { position: relative; z-index: 1; }
 .eyebrow { font-size: 11px; font-weight: 650; letter-spacing: 1.7px; line-height: 1.6; }
 .hero-copy .eyebrow { display: flex; align-items: center; gap: 9px; }
@@ -46,6 +46,20 @@ h1 { margin-top: 29px; font-size: clamp(40px, 4.1vw, 58px); font-weight: 650; le
 .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 18px 26px; margin-top: 29px; }
 .hero-actions .button { margin-top: 0; }
 .hero-note { margin-top: 16px; color: var(--muted); font-size: 12px; }
+.hero-examples-label { margin-top: 32px; font-size: 19px; font-weight: 650; letter-spacing: -.4px; }
+.hero-examples { display: grid; gap: 12px; margin: 14px 0 0; padding: 0; list-style: none; }
+.hero-examples li { display: grid; gap: 2px; padding-left: 14px; border-left: 3px solid var(--primary); }
+.hero-examples .concern { font-size: 16px; font-weight: 650; }
+.hero-examples .answer { color: var(--primary); font-size: 13px; }
+.hero-examples .answer::before { content: "→ "; }
+.hero-art { display: flex; flex-direction: column; justify-content: center; padding: 120px 8% 32px; }
+.hero-proof { position: relative; z-index: 1; margin: 0; }
+.proof-main { display: block; transform: rotate(-3deg); }
+.proof-main img, .proof-sub { display: block; width: 100%; height: auto; background: #fff; border: 1px solid #d3cde2; border-radius: 8px; box-shadow: 10px 16px 0 #d9d2ea; }
+.proof-sub { position: relative; width: 52%; margin: -14% -3% 0 auto; transform: rotate(4deg); }
+.hero-proof figcaption { margin-top: 22px; color: var(--muted); font-size: 11px; line-height: 1.7; text-align: center; }
+.hero-solution { margin-top: 28px; font-size: 17px; }
+.hero-solution strong { color: var(--ink); font-size: 19px; letter-spacing: -.4px; }
 .hero-art { min-height: 430px; position: relative; background: #eeecf6; border-radius: 50% 50% 10px 10px; overflow: hidden; }
 .art-caption { position: absolute; top: 51px; left: 0; width: 100%; text-align: center; font-size: 9px; letter-spacing: 2px; color: #645c84; }
 .orbit { position: absolute; width: 350px; height: 350px; border: 1px solid #ded9ed; border-radius: 50%; left: calc(50% - 175px); top: 92px; }
@@ -71,6 +85,9 @@ h2 { font-size: clamp(28px, 3vw, 40px); line-height: 1.45; letter-spacing: -1.5p
 .item-number { color: #66578e; font-size: 12px; }
 .service-grid h3, .process h3 { margin-block: 20px 13px; font-size: 20px; letter-spacing: -.6px; font-weight: 600; }
 .service-grid p, .process p { color: var(--muted); font-size: 14px; }
+.service-experience { margin-top: 18px; padding: 14px 16px; background: #f0edf7; border-radius: 8px; }
+.service-experience span { font-size: 11px; font-weight: 650; color: var(--primary); }
+.service-experience ul { margin: 6px 0 0; padding-left: 18px; color: var(--muted); font-size: 13px; line-height: 1.8; }
 .service-detail { display: block; margin-top: 20px; color: var(--primary); font-size: 11px; line-height: 1.7; }
 .product { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: #f0edf7; border-radius: 12px; overflow: hidden; }
 .product + .product { margin-top: 24px; }
@@ -84,12 +101,6 @@ h2 { font-size: clamp(28px, 3vw, 40px); line-height: 1.45; letter-spacing: -1.5p
 .product-preview { display: flex; flex-direction: column; justify-content: center; gap: 16px; padding: 32px; background: #e6e0f1; }
 .product-preview img { display: block; width: 100%; height: auto; border: 1px solid #d3cde2; border-radius: 7px; box-shadow: 0 12px 24px #332c8510; }
 .product-preview figcaption { color: var(--muted); text-align: center; font-size: 11px; }
-.case-grid { margin-top: 40px; }
-.case-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 40px; padding-block: 32px; border-top: 1px solid var(--line); }
-.case-card h3 { font-size: 23px; letter-spacing: -.5px; }
-.case-copy { max-width: 44rem; }
-.case-card p { font-size: 16px; }
-.case-card .case-detail { margin-top: 14px; color: var(--muted); font-size: 15px; }
 .process { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 32px; margin: 0; padding: 0; list-style: none; }
 .process h3 { font-size: 18px; }
 .process-note { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
@@ -143,13 +154,13 @@ h2 { font-size: clamp(28px, 3vw, 40px); line-height: 1.45; letter-spacing: -1.5p
   .wrap { width: calc(100% - 64px); }
   nav { gap: 16px; font-size: 13px; }
   .brand-logo { width: 185px; }
-  .hero { column-gap: 24px; padding-top: 55px; }
+  .hero { column-gap: 24px; padding-top: 28px; }
   .hero-art { min-height: 405px; }
   .hero-description { font-size: 14px; }
+  .hero-solution { font-size: 16px; }
   .product-copy, .product-preview { padding: 28px; }
   .service-grid { gap: 24px; }
   .product { grid-template-columns: 1fr; }
-  .case-card { grid-template-columns: 1fr; gap: 18px; }
   .process { grid-template-columns: 1fr; gap: 28px 32px; }
 }
 @media (max-width: 720px) {
@@ -158,7 +169,7 @@ h2 { font-size: clamp(28px, 3vw, 40px); line-height: 1.45; letter-spacing: -1.5p
   nav { width: 100%; justify-content: center; flex-wrap: wrap; gap: 12px; font-size: 12px; }
   .nav-pill { padding: 7px 10px; }
   .nav-pill span { margin-left: 5px; }
-  .hero { grid-template-columns: 1fr; padding-top: 42px; }
+  .hero { grid-template-columns: 1fr; padding-top: 24px; }
   h1 { font-size: clamp(38px, 7.5vw, 54px); letter-spacing: -2px; margin-top: 23px; }
   .hero-copy .eyebrow { font-size: 9px; letter-spacing: 1px; }
   .hero-description { margin-top: 27px; }
@@ -175,8 +186,6 @@ h2 { font-size: clamp(28px, 3vw, 40px); line-height: 1.45; letter-spacing: -1.5p
   .service-grid { gap: 28px; }
   .product-copy { padding: 24px; }
   .product-preview { padding: 24px; }
-  .case-grid { margin-top: 32px; }
-  .case-card { padding-block: 28px; }
   .process { grid-template-columns: 1fr; gap: 28px; }
   .case-figures { grid-template-columns: 1fr; padding: 20px; }
   .case-facts { grid-template-columns: 1fr; gap: 2px; }
