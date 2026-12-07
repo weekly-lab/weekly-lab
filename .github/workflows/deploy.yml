@@ -10,6 +10,7 @@ on:
       - 'sitemap.xml'
       - 'llms.txt'
       - 'assets/**'
+      - 'cases/**'
       - '.github/workflows/deploy.yml'
   workflow_dispatch:
 
@@ -44,6 +45,6 @@ jobs:
           username: ${{ secrets.SSH_USER }}
           key: ${{ secrets.SSH_KEY }}
           fingerprint: ${{ secrets.SSH_FINGERPRINT }}
-          source: 'index.html,styles.css,robots.txt,sitemap.xml,llms.txt,assets'
+          source: 'index.html,styles.css,robots.txt,sitemap.xml,llms.txt,assets,cases'
           target: /usr/share/nginx/weekly-lab
           overwrite: true

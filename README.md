@@ -23,6 +23,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 |---|---|
 | `index.html` | 홈페이지 콘텐츠와 상담 링크 |
 | `styles.css` | 스타일과 반응형 레이아웃 |
+| `cases/` | 사례별 상세 페이지 (`cases/<사례>/index.html`) |
 | `llms.txt` | AI 도구를 위한 공개 서비스 요약과 상세 링크 |
 | `assets/` | 로고와 서비스 소개 이미지 |
 | `.github/workflows/deploy.yml` | 정적 파일 자동 배포 |
