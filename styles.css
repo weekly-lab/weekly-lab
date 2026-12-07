@@ -193,3 +193,10 @@ h2 { font-size: clamp(28px, 3vw, 40px); line-height: 1.45; letter-spacing: -1.5p
   nav { gap: 10px; font-size: 11px; }
   .nav-pill { padding-inline: 8px; }
 }
+
+.pricing-scroll { overflow-x: auto; max-width: 48em; margin-block: 16px; }
+.pricing-scroll table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 14px; }
+.pricing-scroll th, .pricing-scroll td { padding: 10px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; color: var(--muted); }
+.pricing-scroll thead th { font-size: 12px; font-weight: 500; }
+.pricing-scroll tbody th, .pricing-scroll td:nth-child(2) { white-space: nowrap; color: var(--primary); font-weight: 600; }
+.pricing-examples { margin-top: 8px; padding-left: 1.2em; color: var(--muted); font-size: 14px; }
