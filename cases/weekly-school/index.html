@@ -22,6 +22,32 @@
     <link rel="canonical" href="https://weekly-lab.com/cases/weekly-school/">
     <link rel="icon" href="/assets/weeklylab-logo.png">
     <link rel="stylesheet" href="/styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "headline": "위클리스쿨 기획, 개발과 운영",
+            "description": "주일학교 출석부와 엑셀 명단을 따로 관리하던 불편을 줄이려고 직접 기획하고 개발해 운영 중인 출석 관리 서비스 위클리스쿨의 개발 사례입니다.",
+            "image": "https://weekly-lab.com/assets/weekly-school-preview.png",
+            "datePublished": "2026-12-07",
+            "dateModified": "2026-12-14",
+            "inLanguage": "ko",
+            "mainEntityOfPage": "https://weekly-lab.com/cases/weekly-school/",
+            "author": { "@type": "Organization", "@id": "https://weekly-lab.com/#organization", "name": "위클리랩", "url": "https://weekly-lab.com/" },
+            "publisher": { "@type": "Organization", "@id": "https://weekly-lab.com/#organization", "name": "위클리랩", "url": "https://weekly-lab.com/" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://weekly-lab.com/" },
+              { "@type": "ListItem", "position": 2, "name": "위클리스쿨", "item": "https://weekly-lab.com/cases/weekly-school/" }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main">본문으로 바로가기</a>
@@ -42,13 +68,13 @@
       <article class="wrap section">
         <nav class="breadcrumb" aria-label="현재 위치"><a href="/">홈</a> / <a href="/#work">구축/개발 사례</a> / <span aria-current="page">위클리스쿨</span></nav>
         <span class="tag">주일학교 출석 관리</span>
-        <h1>위클리스쿨 기획, 개발과 운영<span>Weekly School</span></h1>
+        <h1>위클리스쿨 기획, 개발과 운영 <span>Weekly School</span></h1>
         <div class="case-intro"><p>주일학교 교사로 활동하며 종이 출석부와 엑셀 명단을 따로 관리하는 불편을 겪고 직접 만든 출석 관리 서비스입니다.</p><p>2022년 3월에 첫 버전을 배포한 뒤 지금까지 운영하며 기능을 넓혀 왔습니다.</p></div>
         <dl class="case-facts"><dt>형태</dt><dd>위클리랩이 운영하는 자체 서비스</dd><dt>기간</dt><dd>2022년 3월 첫 배포, 현재 운영 중</dd><dt>위클리랩 역할</dt><dd>기획, 디자인, 개발과 운영</dd><dt>기술</dt><dd>TypeScript, React, Node.js, Express, tRPC, Prisma, MySQL</dd></dl>
         <div class="case-figures"><figure><img src="/assets/weekly-school-preview.png" alt="위클리스쿨 웹사이트의 서비스 소개 화면" loading="lazy" width="1425" height="925"><figcaption>서비스 소개 화면</figcaption></figure><figure><img src="/assets/weekly-school-calendar.png" alt="위클리스쿨 소개 화면의 출석 달력 예시" loading="lazy" width="670" height="420"><figcaption>출석 달력 예시</figcaption></figure></div>
         <section class="case-section" aria-labelledby="need-title"><h2 id="need-title">필요했던 것</h2><p>종이 출석부와 엑셀 명단이 따로 있어 출석 집계와 통계를 매번 손으로 다시 해야 했습니다.</p><p>주일 아침 미사 직전처럼 바쁜 순간에도 휴대폰으로 바로 출석을 기록할 방법이 필요했습니다.</p></section>
         <section class="case-section" aria-labelledby="features-title"><h2 id="features-title">주요 기능</h2><ul class="product-features"><li>엑셀 학생 명단 가져오기</li><li>휴대폰에서 탭 한 번으로 출석 기록, 앱 설치 없이 사용</li><li>달력으로 보는 출석 현황과 이번 달 축일</li><li>출석률, 학년별 통계와 우수 출석 순위 자동 계산</li><li>단체별 접근 권한 관리와 회계 기록</li></ul></section>
-        <p class="case-links"><a class="text-link" href="https://weekly-school.site/landing" target="_blank" rel="noopener noreferrer">위클리스쿨 서비스 보기 <span aria-hidden="true">↗</span><span class="sr-only"> (새 탭)</span></a><a class="text-link" href="/#work">다른 사례 보기 <span aria-hidden="true">←</span></a></p>
+        <p class="case-links"><a class="text-link" href="https://weekly-school.site/landing" target="_blank" rel="noopener noreferrer">위클리스쿨 서비스 보기 <span aria-hidden="true">↗</span><span class="sr-only"> (새 탭)</span></a><a class="text-link" href="/#work">다른 사례 보기 <span aria-hidden="true">←</span></a><a class="text-link" href="/cases/jangwi-church/">장위동성당 홈페이지 구축 사례 보기 <span aria-hidden="true">→</span></a></p>
       </article>
 
       <section class="closing" id="contact" aria-labelledby="contact-title">
@@ -69,7 +95,7 @@
     <footer class="site-footer wrap">
       <div class="footer-brand"><a class="brand" href="/" aria-label="위클리랩 홈"><svg class="brand-logo" viewBox="220 625 1160 250" role="img" aria-label="WEEKLY LAB, 노란 별 로고"><image href="/assets/weeklylab-logo.png" width="1600" height="1600"/></svg></a><p>문제의 핵심을 짚고, 필요한 것을 만듭니다.</p></div>
       <div class="business-info">
-        <p><strong>위클리랩</strong><span>대표 최동철</span><span>사업자등록번호 557-36-01673</span></p>
+        <p><strong>위클리랩</strong> <span>대표 최동철</span> <span>사업자등록번호 557-36-01673</span></p>
         <address><a href="mailto:dc-choi@weekly-lab.com">dc-choi@weekly-lab.com</a></address>
         <p class="copyright">© 2026 Weekly Lab</p>
       </div>
