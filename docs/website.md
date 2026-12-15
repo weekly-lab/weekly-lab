@@ -119,8 +119,7 @@ CMS처럼 기술적으로 정확한 용어는 쉬운 말로 바꾸지 않고 그
 AI 검색 관련 파일, 접근 점검과 측정 기준은 [GEO 관리](geo.md)를 참고합니다.
 
 위클리스쿨과 같은 인스턴스에서 GitHub Actions의 SCP 전송과 Nginx로 서비스합니다.
-기본 주소는 `https://weekly-lab.com`이며, `www.weekly-lab.com`도 지원합니다.
+기본 주소는 `https://weekly-lab.com`이며, `www.weekly-lab.com`은 기본 주소로 301 이동합니다.
 정적 파일 경로는 `/usr/share/nginx/weekly-lab`으로 분리합니다.
 DNS, GitHub Secrets, 인증서 발급과 Nginx 적용 순서는 [배포 안내](../deploy/README.md)를 참고합니다.
 2026년 10월 9일 자동 배포 성공과 두 도메인의 HTTPS 응답, 배포 파일 일치를 확인했습니다.
-당시 `www` 주소도 동일한 페이지를 직접 제공했습니다. 저장소의 HTTPS 설정 예시는 기본 주소로 이동하도록 구성되어 있으므로 서버 설정 변경 시 이 차이를 확인합니다.

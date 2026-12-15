@@ -50,9 +50,8 @@ GEO(Generative Engine Optimization)는 AI 검색에서 위클리랩이 발견되
 후속 진단에서 Googlebot의 16:51:14와 16:58:58 사이트맵 요청이 모두 200인 것을 서버 로그로 확인했고, 요청 IP의 역방향/정방향 DNS도 대조했다.
 17:16:46 Search Console 실시간 검사에서도 사이트맵 크롤링 허용과 가져오기 성공을 확인했다. 현재 접근 오류는 재현되지 않으며 Google 측 처리나 보고서 반영 지연은 가설이다. 최초 실패 원인은 확정하지 못했다.
 
-운영 파일은 `/etc/nginx/conf.d/weekly-lab.com.conf`이며 `https://$host$request_uri`로 이동하므로 www를 유지한다.
-저장소 Nginx 예시의 www 제거는 주소 통일을 위한 선택 사항이며 사이트맵 오류 해결의 필수 조건이 아니다.
-변경을 선택하면 [서버 설정 절차](../deploy/README.md)에 따라 실제 파일을 대조한다. 정적 파일 배포로 서버 설정은 바뀌지 않는다.
+운영 파일은 `/etc/nginx/conf.d/weekly-lab.com.conf`이며, www와 HTTP를 대표 주소로 301 이동하고 `/cases/`는 `/#work`로 이동한다.
+설정을 바꿀 때는 [서버 설정 절차](../deploy/README.md)에 따라 저장소 예시와 실제 파일을 대조한다. 정적 파일 배포로 서버 설정은 바뀌지 않는다.
 
 ## 성과를 나눠 기록하기
 
